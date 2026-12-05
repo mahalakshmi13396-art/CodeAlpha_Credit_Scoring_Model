@@ -41,6 +41,10 @@ Logistic Regression
 - Training Data: 80%
 - Testing Data: 20%
 - Accuracy: 78.5%
+- Precision: 0.83 (Good), 0.66 (Bad)
+- Recall: 0.87 (Good), 0.58 (Bad)
+- F1-score: 0.85 (Good), 0.62 (Bad)
+- ROC-AUC: [Your calculated result]
 
 ## Evaluation Metrics
 - Precision
@@ -52,6 +56,7 @@ Logistic Regression
 - `CodeAlpha_Credit_Scoring_Model.ipynb` – Jupyter Notebook
 - `credit_scoring_model (1).pkl` – Trained model
 - `credit_scaler (1).pkl` – Feature scaler
+
 
 ## Conclusion
 The Logistic Regression model achieved 78.5% accuracy on the test dataset. This project demonstrates the basic Machine Learning workflow for credit risk classification.
